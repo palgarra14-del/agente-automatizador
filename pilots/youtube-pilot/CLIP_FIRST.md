@@ -98,11 +98,11 @@ comparisons, judging usable seconds rather than the number of generations.
 - Retain original test privately, not in Git. No additional generation yet.
 
 ### Next decision
-Compare Omni 1.2 Flash with the identical scene/constraints only when budget
-allows, one result (720p 8s shown at 24 points). Use the same rubric and judge
-whether its extra cost buys usable footage. A simpler shot with a single
-clear action may be better after the controlled comparison. No automatic
-reruns, no auto-upscale, no paid API or browser bot evasion.
+Owner rejected the Flow test and cost. External video generation is paused:
+no credit spend, further provider comparisons or automatic reruns without new
+explicit authorization. Prioritize our local clip-first renderer and reusable
+native motion layer (see NATIVE_MOTION.md). Retain benchmark observations
+only as historical evidence, not a queued action.
 
 For each sample record provider/model/settings, requested/observed credits,
 actual duration, resolution, prompt, evidence/keyframes, and accepted duration.
