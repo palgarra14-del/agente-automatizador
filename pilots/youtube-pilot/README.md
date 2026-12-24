@@ -83,3 +83,12 @@ cost, processing result and remote video ID; keep credentials and private
 channel data out of the repository. Weekly owner report: retention, watch
 hours, valid Shorts views, production cost/time, failures and exceptions.
 No revenue or monetization date is guaranteed.
+
+## Clip-first assembler (theme-independent, experimental)
+See [CLIP_FIRST.md](CLIP_FIRST.md) for the architecture, tool allocation,
+constraints and plan contract. To inspect without render:
+`python3 pilots/youtube-pilot/compose_short.py plan.json /path/to/assets`.
+Supply a new output directory as the third argument only after passing source
+preflight; then apply the existing `quality.mjs` to the completed bundle.
+`python3 -m unittest discover -s pilots/youtube-pilot -p 'test_*.py'`.
+No publication, provider calls or orchestrator changes.
