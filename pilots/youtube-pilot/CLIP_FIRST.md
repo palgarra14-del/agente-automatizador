@@ -28,7 +28,8 @@ Do not copy the creator's material, script, style identity, or protected audio.
   be verified. Runway's official free plan gives one-time 125 credits, not
   perpetual free generation. https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details
   Directory shows fal, Runway, Higgsfield, invideo and others disconnected.
-  No provider is selected, connected or treated as a sustainable free source.
+  Flow is now verified as a manually accessible experimental source (see
+  benchmark below), not an unattended or guaranteed free supply.
 
 ## General assembler
 `compose_short.py PLAN.json SOURCE_ROOT [OUTPUT]`. With no OUTPUT, probes
@@ -68,7 +69,53 @@ transcription or advanced transitions yet.
   or warnings; editorial approval remains blocked. Never publish fixture.
 - Run time in the isolated work environment ~48 seconds for the complete
   assembly, not a guarantee of other hardware or real content costs.
-- No new creative video generated or published; renderer not integrated
-  with production runtime. Next: select a genuinely publishable brief and
-  use the smallest original-motion/source trial necessary to validate it,
-  then one full candidate with an independent listening/visual review.
+- One new generated visual test is documented below. Nothing published;
+  renderer not integrated with production runtime.
+
+## Generator benchmark — 2026-12-24
+Reference: Dan Kieft, *I Tried Every AI Video Generator - Full Tierlist*
+https://www.youtube.com/watch?v=tnG3TIULBro
+The published chapters compare prompt adherence, consistency, lip-sync,
+text-to-video, video editing, cinematography, animation and motion graphics.
+Do not infer the winner from chapter metadata. Adopt controlled same-brief
+comparisons, judging usable seconds rather than the number of generations.
+
+### Run 01 — observed, not a finished Short
+- Google Flow account displayed PLUS, 250 available points before the run.
+  User explicitly authorized a no-new-spend test. One 10-point generation
+  selected, no upgrade, card, purchase, or upload to YouTube.
+- Direct mode, Veo 3.1 Lite, 9:16, 720p, 8s, x1. Original fictional miniature
+  robot pushes glass marble along a wooden groove into a brass cup, triggering
+  a mechanical flower; prompt requested silent visual only.
+- Generation completed and original 720p file downloaded. ffprobe:
+  H.264, 720x1280, 24fps, 192 frames, 8.000s. Provider returned an AAC stream
+  despite silent request; it was stripped without video re-encoding.
+- Reviewed frames at each second: attractive warm macro lighting, material
+  texture and distinct robot; genuine object/arm and mechanical flower movement.
+  Failure: marble is already in cup at opening, no clear uninterrupted
+  roll along the requested groove, payoff delayed to about 5s. Do not approve
+  as a standalone Short. Good visual source experiment, not evidence of demand.
+- Retain original test privately, not in Git. No additional generation yet.
+
+### Next decision
+Compare Omni 1.2 Flash with the identical scene/constraints only when budget
+allows, one result (720p 8s shown at 24 points). Use the same rubric and judge
+whether its extra cost buys usable footage. A simpler shot with a single
+clear action may be better after the controlled comparison. No automatic
+reruns, no auto-upscale, no paid API or browser bot evasion.
+
+For each sample record provider/model/settings, requested/observed credits,
+actual duration, resolution, prompt, evidence/keyframes, and accepted duration.
+Rate visual craft, subject/geometry consistency, physical action and prompt
+fidelity, opening/payoff, and visible artifacts independently on 0–5
+(0 unusable, 3 needs editing, 5 clearly achieved). Reject when action is
+ambiguous, continuity is broken, rights/disclosure are unresolved, or the
+visual does not serve the editorial concept. Model ranking is provisional
+until comparative evidence exists. Credits per approved second =
+credits consumed / approved seconds; zero approved seconds means reject
+rather than invent a favorable rate.
+
+Flow documentation: https://support.google.com/flow/answer/16353334
+The existing account's PLUS balance does not prove a renewable free-tier
+budget. Verify plan/credit policy and commercial use prior to scheduling;
+manual UI proof is not an API or autonomous production integration.
