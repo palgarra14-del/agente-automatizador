@@ -56,3 +56,37 @@ must remain inconclusive. Use a minimum of three distinct concepts per format
 before deciding which deserves a second round. Don't infer profitability until
 actual channel revenue data is available. If no format meets quality or shows
 audience signal, pause and improve rather than increase volume.
+
+## Visual design experiment — same script, different art direction
+Public references (observational, not causal):
+- Zack D. Films, https://www.youtube.com/watch?v=f0xO52ZEKWE (~24.7M observed views).
+  Producer portfolio https://chrisreillyportfolio.com/zackdfilms.php shows varied
+  single-subject 3D compositions and economical production. Do not copy scenes.
+- Cleo Abram, https://www.youtube.com/watch?v=2gyToi1T0zM (~6.0M observed views).
+  https://videoconsortium.org/mag/episode-8-cleo-abram describes identifying
+  a key visual before writing a script; the picture should explain the claim.
+- Colt & Monty (~15.8M) demonstrates coherent texture, warm light and story
+  payoff per uploader's description; Angela Cut ASMR (~11.4M) emphasizes
+  one striking visual subject. Neither proves profitability or retention.
+- Platform visual placement guidance:
+  https://support.google.com/youtube/answer/16215842
+
+Test two private versions of the same 29-second ranking, using identical
+authorized source files, narration, factual claims, sequence and timing.
+The optional `--style cinematic` renderer applies an original design system:
+- warm ivory #FFF5E3, amber #FFD078, and dark ink #101820; source colors
+  remain recognizable, with mild exposure/contrast/saturation adjustment;
+- large condensed titles, rank badges supporting navigation, and short
+  phrase-level subtitles with one semantic highlight, not invented word timing;
+- subject-first crops, localized gradients for legibility, easing on alternating
+  zoom-out and zoom-in, a static marker when explaining a real location;
+- generous side/bottom clearance, inset imagery with attribution intact,
+  prominent 125 m and 40 km measurements, a labeled original schematic,
+  and timed 160 ms callout fades at the existing caption cue;
+- no new audio, generative video, paid service, or new media sources.
+The original editorial style is still default; new style is a reversible
+experiment, not a proven winner. Compare privately first: first-frame impact,
+legibility at phone size, subject visibility, continuity, factual fidelity,
+visual polish, and review of full audiovisual sync. Do not upload duplicates
+publicly just to A/B an editing change. Use distinct future concepts and
+record style as an experiment variable, then compare cohorts at 24h / 7d.
