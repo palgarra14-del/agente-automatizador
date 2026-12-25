@@ -1,0 +1,339 @@
+{
+  "title": "Double the area",
+  "duration": 18,
+  "beats": [
+    {
+      "id": "approach",
+      "start": 0,
+      "end": 1.35,
+      "action": "Pip finds a unit square and approaches."
+    },
+    {
+      "id": "stretch",
+      "start": 1.35,
+      "end": 3.42,
+      "action": "Pip doubles the side, not the area."
+    },
+    {
+      "id": "mistake",
+      "start": 3.42,
+      "end": 4.62,
+      "action": "Four unit cells reveal the mistake."
+    },
+    {
+      "id": "reset",
+      "start": 4.62,
+      "end": 5.55,
+      "action": "Restore the unit square."
+    },
+    {
+      "id": "duplicate",
+      "start": 5.55,
+      "end": 6.3,
+      "action": "Two unit squares separate."
+    },
+    {
+      "id": "cut_a",
+      "start": 6.3,
+      "end": 7.05,
+      "action": "Draw the first diagonal."
+    },
+    {
+      "id": "transfer",
+      "start": 7.05,
+      "end": 7.78,
+      "action": "Move to the second square."
+    },
+    {
+      "id": "cut_b",
+      "start": 7.78,
+      "end": 8.5,
+      "action": "Draw the second diagonal."
+    },
+    {
+      "id": "prepare",
+      "start": 8.5,
+      "end": 8.9,
+      "action": "Ready the manipulator."
+    },
+    {
+      "id": "assemble",
+      "start": 8.9,
+      "end": 12.6,
+      "action": "Move four rigid triangles into a square."
+    },
+    {
+      "id": "pause",
+      "start": 12.6,
+      "end": 12.85,
+      "action": "Hold the assembled figure."
+    },
+    {
+      "id": "rotate",
+      "start": 12.85,
+      "end": 14.45,
+      "action": "Rotate the complete square upright."
+    },
+    {
+      "id": "reveal",
+      "start": 14.45,
+      "end": 18,
+      "action": "Show side sqrt(2), area 2; Pip celebrates."
+    }
+  ],
+  "rigid_tracks": [
+    {
+      "id": "piece0",
+      "beat": "assemble",
+      "offset": 0.0,
+      "length": 0.85,
+      "source": [
+        128,
+        390
+      ],
+      "target": [
+        350,
+        765
+      ],
+      "angle0_deg": 0,
+      "angle1_deg": 0,
+      "arc": [
+        48,
+        -34
+      ]
+    },
+    {
+      "id": "piece1",
+      "beat": "assemble",
+      "offset": 0.95,
+      "length": 0.85,
+      "source": [
+        296,
+        558
+      ],
+      "target": [
+        350,
+        765
+      ],
+      "angle0_deg": 180,
+      "angle1_deg": 180,
+      "arc": [
+        -48,
+        -34
+      ]
+    },
+    {
+      "id": "piece2",
+      "beat": "assemble",
+      "offset": 1.9,
+      "length": 0.85,
+      "source": [
+        404,
+        390
+      ],
+      "target": [
+        350,
+        765
+      ],
+      "angle0_deg": 0,
+      "angle1_deg": -90,
+      "arc": [
+        48,
+        -34
+      ]
+    },
+    {
+      "id": "piece3",
+      "beat": "assemble",
+      "offset": 2.85,
+      "length": 0.85,
+      "source": [
+        572,
+        558
+      ],
+      "target": [
+        350,
+        765
+      ],
+      "angle0_deg": 180,
+      "angle1_deg": 90,
+      "arc": [
+        -48,
+        -34
+      ]
+    }
+  ],
+  "sound_events": [
+    {
+      "anchor": "approach",
+      "edge": "start",
+      "offset": 0.32,
+      "length": 0.44,
+      "amp": 0.038,
+      "kind": "swish",
+      "pan": -0.5
+    },
+    {
+      "anchor": "approach",
+      "edge": "start",
+      "offset": 1.34,
+      "length": 2.03,
+      "amp": 0.024,
+      "kind": "slide",
+      "pan": 0
+    },
+    {
+      "anchor": "mistake",
+      "edge": "start",
+      "offset": 0.01,
+      "length": 0.22,
+      "amp": 0.11,
+      "kind": "tap",
+      "pan": 0
+    },
+    {
+      "anchor": "reset",
+      "edge": "start",
+      "offset": 0,
+      "length": 0.92,
+      "amp": 0.032,
+      "kind": "slide",
+      "pan": 0
+    },
+    {
+      "anchor": "duplicate",
+      "edge": "start",
+      "offset": 0.03,
+      "length": 0.72,
+      "amp": 0.036,
+      "kind": "swish",
+      "pan": 0
+    },
+    {
+      "anchor": "cut_a",
+      "edge": "start",
+      "offset": 0,
+      "length": 0.75,
+      "amp": 0.054,
+      "kind": "swish",
+      "pan": -0.6
+    },
+    {
+      "anchor": "cut_b",
+      "edge": "start",
+      "offset": 0,
+      "length": 0.72,
+      "amp": 0.054,
+      "kind": "swish",
+      "pan": 0.6
+    },
+    {
+      "anchor": "piece0",
+      "edge": "start",
+      "offset": 0,
+      "length": 0.85,
+      "amp": 0.032,
+      "kind": "swish",
+      "pan": -0.4
+    },
+    {
+      "anchor": "piece0",
+      "edge": "end",
+      "offset": 0,
+      "length": 0.17,
+      "amp": 0.13,
+      "kind": "tap",
+      "pan": 0
+    },
+    {
+      "anchor": "piece1",
+      "edge": "start",
+      "offset": 0,
+      "length": 0.85,
+      "amp": 0.032,
+      "kind": "swish",
+      "pan": 0.4
+    },
+    {
+      "anchor": "piece1",
+      "edge": "end",
+      "offset": 0,
+      "length": 0.17,
+      "amp": 0.13,
+      "kind": "tap",
+      "pan": 0
+    },
+    {
+      "anchor": "piece2",
+      "edge": "start",
+      "offset": 0,
+      "length": 0.85,
+      "amp": 0.032,
+      "kind": "swish",
+      "pan": -0.4
+    },
+    {
+      "anchor": "piece2",
+      "edge": "end",
+      "offset": 0,
+      "length": 0.17,
+      "amp": 0.13,
+      "kind": "tap",
+      "pan": 0
+    },
+    {
+      "anchor": "piece3",
+      "edge": "start",
+      "offset": 0,
+      "length": 0.85,
+      "amp": 0.032,
+      "kind": "swish",
+      "pan": 0.4
+    },
+    {
+      "anchor": "piece3",
+      "edge": "end",
+      "offset": 0,
+      "length": 0.17,
+      "amp": 0.13,
+      "kind": "tap",
+      "pan": 0
+    },
+    {
+      "anchor": "rotate",
+      "edge": "start",
+      "offset": 0,
+      "length": 1.6,
+      "amp": 0.035,
+      "kind": "slide",
+      "pan": 0
+    },
+    {
+      "anchor": "reveal",
+      "edge": "start",
+      "offset": 0,
+      "length": 0.22,
+      "amp": 0.11,
+      "kind": "tap",
+      "pan": 0
+    },
+    {
+      "anchor": "reveal",
+      "edge": "start",
+      "offset": 0.12,
+      "length": 0.34,
+      "amp": 0.037,
+      "kind": "swish",
+      "pan": 0
+    },
+    {
+      "anchor": "reveal",
+      "edge": "start",
+      "offset": 0.94,
+      "length": 0.22,
+      "amp": 0.038,
+      "kind": "swish",
+      "pan": 0
+    }
+  ]
+}
