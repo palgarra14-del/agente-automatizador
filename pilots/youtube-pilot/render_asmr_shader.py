@@ -26,7 +26,7 @@ def context(w,h):
     if not ctx or not surf or not e('eglMakeCurrent',U,P,P,P,P)(d,surf,surf,ctx):raise RuntimeError('EGL context failed')
     return E,d,ctx,surf
 
-def gl_renderer(w,h,source):
+def gl_renderer(w,h,source, surface_shape=None):
     keep=context(w,h)
     G=C.CDLL('libGLESv2.so.2')
     def g(n,r,*args):return bind(G,n,r,list(args))
@@ -53,7 +53,24 @@ def gl_renderer(w,h,source):
     tl=loc(pg,b'time');settime=g('glUniform1f',None,I,F)
     draw=g('glDrawArrays',None,U,I,I);read=g('glReadPixels',None,I,I,I,I,U,U,P)
     data=C.create_string_buffer(w*h*4)
-    def render(t):
+    if surface_shape is not None:
+        nx,nz=surface_shape
+        tex=U();g('glGenTextures',None,I,C.POINTER(U))(1,C.byref(tex))
+        g('glBindTexture',None,U,U)(0x0DE1,tex)
+        param=g('glTexParameteri',None,U,U,I)
+        for name,value in ((0x2801,0x2600),(0x2800,0x2600),(0x2802,0x812F),(0x2803,0x812F)):
+            param(0x0DE1,name,value)
+        g('glTexImage2D',None,U,I,I,I,I,I,U,U,P)(0x0DE1,0,0x822E,nx,nz,0,0x1903,0x1406,None)
+        g('glUniform1i',None,I,I)(loc(pg,b'heightfield'),0)
+        upload=g('glTexSubImage2D',None,U,I,I,I,I,I,U,U,P)
+        pl=loc(pg,b'toolPose');setpose=g('glUniform3f',None,I,F,F,F)
+    def render(t,surface=None,pose=None):
+        if surface_shape is not None:
+            import numpy as np
+            surface=np.ascontiguousarray(surface,dtype=np.float32)
+            if surface.shape!=(nz,nx) or pose is None:raise ValueError('surface dimensions or tool pose missing')
+            upload(0x0DE1,0,0,0,nx,nz,0x1903,0x1406,surface.ctypes.data)
+            setpose(pl,*pose)
         settime(tl,t);draw(4,0,3);read(0,0,w,h,0x1908,0x1401,data)
         return Image.frombytes('RGBA',(w,h),data.raw).transpose(Image.Transpose.FLIP_TOP_BOTTOM).convert('RGB')
     return render
